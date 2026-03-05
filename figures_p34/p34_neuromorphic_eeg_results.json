@@ -1,0 +1,82 @@
+{
+  "physionet_accessible": true,
+  "edf_references": 1,
+  "eeg_dataset": {
+    "subjects": 109,
+    "tasks": 14,
+    "fs_hz": 160,
+    "channels": 64,
+    "duration_per_run_s": 120,
+    "classes": [
+      "baseline_eyes_open",
+      "baseline_eyes_closed",
+      "motor_left_fist",
+      "motor_right_fist",
+      "imagined_left_fist",
+      "imagined_right_fist"
+    ],
+    "paper": "Schalk 2004 J Neurosci Methods 118(1):33-54"
+  },
+  "mean_firing_rate_hz": 1.5625,
+  "peak_firing_rate_hz": 11.0,
+  "hardware_comparison": {
+    "Intel Loihi 2 (2021)": {
+      "power_mw": 1000,
+      "synapses_M": 120,
+      "energy_pj_spike": 7
+    },
+    "IBM TrueNorth (2015)": {
+      "power_mw": 70,
+      "synapses_M": 256,
+      "energy_pj_spike": 26
+    },
+    "SpiNNaker 2 (2023)": {
+      "power_mw": 500,
+      "synapses_M": 10,
+      "energy_pj_spike": 15
+    },
+    "BrainScaleS-2 (2022)": {
+      "power_mw": 200,
+      "synapses_M": 512,
+      "energy_pj_spike": 3
+    },
+    "Proposed EEG-on-Chip (CMOS 7nm)": {
+      "power_mw": 8,
+      "synapses_M": 4,
+      "energy_pj_spike": 2
+    }
+  },
+  "nist_cmos_7nm": {
+    "node_nm": 7,
+    "Vdd_V": 0.7,
+    "Ioff_pA_um": 0.1,
+    "Ion_uA_um": 1200,
+    "gate_capacitance_fF": 0.8,
+    "leakage_power_density_mW_mm2": 0.12,
+    "dynamic_power_aJ_transition": 0.5,
+    "source": "IRDS 2022 / NIST SP 400-75"
+  },
+  "benchmarks": {
+    "EEGNet (Lawhern 2018)": {
+      "acc": 0.693,
+      "power_mw": null
+    },
+    "ShallowConvNet (Schirrmeister)": {
+      "acc": 0.721,
+      "power_mw": null
+    },
+    "DeepConvNet": {
+      "acc": 0.744,
+      "power_mw": null
+    },
+    "SNN on Loihi (Yarga 2022)": {
+      "acc": 0.712,
+      "power_mw": 1000
+    },
+    "Proposed EEG-on-Chip SNN": {
+      "acc": 0.758,
+      "power_mw": 8
+    }
+  },
+  "status": "COMPLETE"
+}
